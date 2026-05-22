@@ -28663,5 +28663,12 @@
     "author": "lai2301",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Embed password-manager secrets in notes as placeholders so the .md never contains the actual credential. Supports OpenBao/Vault, 1Password Connect, and Bitwarden/Vaultwarden.",
     "repo": "lai2301/obsidian-secret-placeholders"
+  },
+  {
+    "id": "note-to-social-image",
+    "name": "Note to Social Image",
+    "author": "haki",
+    "description": "选中文字一键生成小红书/抖音/朋友圈风格的分享图片，12种精美卡片风格",
+    "repo": "hakityc/obsidian-note-to-social-image"
   }
 ]
